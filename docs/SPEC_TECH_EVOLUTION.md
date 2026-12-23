@@ -56,14 +56,14 @@ This spec turns those findings into **descriptive milestones** (not bare letters
 #### Deliverables
 
 - [ ] `CHANGELOG.json` entry for **1.0.3** (kernel registers `playerSheetApi`; docs already describe it)
-- [ ] Lockstep bump all `@bari77/gc-*` to **1.0.3**, tag **`v1.0.3`**, publish via release workflow
-- [ ] Bump Platform / LoL / WoW / Template Fronts to **1.0.3** (keep `@bari77/*` aligned)
+- [ ] Lockstep bump all `@gamerscommunity-dev/gc-*` to **1.0.3**, tag **`v1.0.3`**, publish via release workflow
+- [ ] Bump Platform / LoL / WoW / Template Fronts to **1.0.3** (keep `@gamerscommunity-dev/*` aligned)
 - [ ] Optionally simplify `app.config.ts` comments that say “until ≥ 1.0.3” once consumed
 - [ ] Confirm playground WoW/LoL still resolve `GameMembershipStore` at root without NG0201
 
 #### Acceptance
 
-- [ ] `npm view @bari77/gc-sdk version` (authed) reports `1.0.3`
+- [ ] `npm view @gamerscommunity-dev/gc-sdk version` (authed) reports `1.0.3`
 - [ ] All game/Platform Fronts lock to 1.0.3; no mixed lockstep versions
 - [ ] Standalone `:4201` / `:4202` and federated shell still boot
 
@@ -107,7 +107,7 @@ This spec turns those findings into **descriptive milestones** (not bare letters
 
 #### Deliverables
 
-- [ ] Parametrized playground pieces in `@bari77/gc-playground` (game URL, i18n inputs/labels, optional session binding)
+- [ ] Parametrized playground pieces in `@gamerscommunity-dev/gc-playground` (game URL, i18n inputs/labels, optional session binding)
 - [ ] LoL + WoW remotes become thin wrappers (`$localize` + persona/mock wiring only)
 - [ ] Template gains the same shell parity (banner / context bar / `users/*` stubs **or** documented minimal mode)
 - [ ] Publish DevKit bump (likely **1.0.4** if E1 already shipped 1.0.3); bump consumers
@@ -149,7 +149,7 @@ This spec turns those findings into **descriptive milestones** (not bare letters
 
 - [ ] Fix LoL specs that still mention a **LFG board** as current (`SPEC_PLAYER_SHEET.md` etc.); point to home LFG chats  
 - [ ] Remove dead Angular CLI artefacts if confirmed unused (e.g. orphan `app.html` on WoW)  
-- [ ] Align `@bari77/gc-workspace-editor` pin style (`1.0.x` vs `^1.0.x`) across LoL / WoW / Template  
+- [ ] Align `@gamerscommunity-dev/gc-workspace-editor` pin style (`1.0.x` vs `^1.0.x`) across LoL / WoW / Template  
 - [ ] Optional: Gateway/contracts note that `LfgAds.Search` remains available though LoL Front no longer exposes a board  
 
 #### Acceptance
@@ -195,7 +195,7 @@ Resume larger **product** UI that would copy LoL↔WoW structure after **E3** (o
 - [ ] E0 at least staged (Local AgentKit) with a path to the GitHub module  
 - [ ] E3 either completed or deferred in writing with owner + date  
 - [ ] `SPEC_TECH_PAUSE.md` T3 P2 checked when E2 lands  
-- [ ] No new `file:` DevKit deps; lockstep `@bari77/*` intact  
+- [ ] No new `file:` DevKit deps; lockstep `@gamerscommunity-dev/*` intact  
 
 ---
 

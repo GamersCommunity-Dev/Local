@@ -108,7 +108,7 @@ Cross-repo hardening before the next game feature wave. Source: architecture rev
   - [x] `PlatformSessionService`
   - [x] `platform-games` service helpers
   - [x] Shared `BaseService` / resource / promise utils if still duplicated
-- [x] Publish `@bari77/gc-sdk` bump; LoL / WoW / Template consume published version
+- [x] Publish `@gamerscommunity-dev/gc-sdk` bump; LoL / WoW / Template consume published version
 - [x] Delete local twins; keep game-only adapters thin
 - [x] Docs snippet in DevKit for “new game remote kernel”
 

@@ -15,7 +15,7 @@ repos/
   Core/
   Gateway/
   Platform/  ← backend + Platform.Front (shell)
-  DevKit/     ← optional (leads); game teams use @bari77/gc-create-game
+  DevKit/     ← optional (leads); game teams use @gamerscommunity-dev/gc-create-game
   Games.*/    ← optional per team
 ```
 
@@ -140,7 +140,7 @@ Authenticate once (PAT with `read:packages`):
 
 ```powershell
 dotnet nuget update source github `
-  --source https://nuget.pkg.github.com/Bari77/index.json `
+  --source https://nuget.pkg.github.com/GamersCommunity-Dev/index.json `
   --username YOUR_GITHUB_USER `
   --password ghp_xxx `
   --store-password-in-clear-text

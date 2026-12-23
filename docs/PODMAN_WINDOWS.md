@@ -146,5 +146,5 @@ Gateway / consumers / Fronts already use these hosts in Development configs — 
 ## Related (not Podman)
 
 - **NuGet GitHub Packages** — see root [README.md](../README.md) (“Core NuGet”).
-- **npm `@bari77/*`** — Front `.npmrc` + `$env:NODE_AUTH_TOKEN` (PAT `read:packages`).
+- **npm `@gamerscommunity-dev/*`** — Front `.npmrc` + `$env:NODE_AUTH_TOKEN` (PAT `read:packages`).
 - **PowerShell `npm.ps1` blocked** — `Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser` or use `npm.cmd`.

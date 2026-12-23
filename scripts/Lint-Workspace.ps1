@@ -1,5 +1,5 @@
 #Requires -Version 5.1
-# Checks every GamersCommunity repo against the shared lint baseline (AgentKit lint/ + @bari77/gc-lint).
+# Checks every GamersCommunity repo against the shared lint baseline (AgentKit lint/ + @gamerscommunity-dev/gc-lint).
 #
 # Usage (from Local):
 #   ./scripts/Lint-Workspace.ps1          # check only, exit 1 on any violation
