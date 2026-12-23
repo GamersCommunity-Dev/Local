@@ -2,7 +2,7 @@
 
 Multi-root GamersCommunity workspace hub.
 
-**Shared module:** [`AgentKit/`](AgentKit/) (submodule → [GamersCommunity.AgentKit](https://github.com/Bari77/GamersCommunity.AgentKit))
+**Shared module:** [`AgentKit/`](AgentKit/) (submodule → [GamersCommunity.AgentKit](https://github.com/GamersCommunity-Dev/AgentKit))
 
 | Doc | Path |
 |-----|------|

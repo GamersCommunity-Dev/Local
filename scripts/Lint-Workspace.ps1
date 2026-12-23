@@ -1,7 +1,7 @@
 #Requires -Version 5.1
 # Checks every GamersCommunity repo against the shared lint baseline (AgentKit lint/ + @bari77/gc-lint).
 #
-# Usage (from GamersCommunity.Local):
+# Usage (from Local):
 #   ./scripts/Lint-Workspace.ps1          # check only, exit 1 on any violation
 #   ./scripts/Lint-Workspace.ps1 -Fix     # prettier --write, eslint --fix, dotnet format
 #   ./scripts/Lint-Workspace.ps1 -Only Platform,WorldOfWarcraft
@@ -16,15 +16,15 @@ $ErrorActionPreference = "Stop"
 $root = (Resolve-Path (Join-Path $PSScriptRoot "..\..")).Path
 
 $targets = @(
-    @{ Name = "DevKit"; Repo = "GamersCommunity.DevKit"; Front = "."; Solution = "GamersCommunity.DevKit.sln" },
-    @{ Name = "Core"; Repo = "GamersCommunity.Core"; Front = $null; Solution = "GamersCommunity.Core.sln" },
-    @{ Name = "Gateway"; Repo = "GamersCommunity.Gateway"; Front = $null; Solution = "GamersCommunity.Gateway.sln" },
-    @{ Name = "Platform"; Repo = "GamersCommunity.Platform"; Front = "Platform.Front"; Solution = "GamersCommunity.Platform.sln" }
+    @{ Name = "DevKit"; Repo = "DevKit"; Front = "."; Solution = "GamersCommunity.DevKit.sln" },
+    @{ Name = "Core"; Repo = "Core"; Front = $null; Solution = "GamersCommunity.Core.sln" },
+    @{ Name = "Gateway"; Repo = "Gateway"; Front = $null; Solution = "GamersCommunity.Gateway.sln" },
+    @{ Name = "Platform"; Repo = "Platform"; Front = "Platform.Front"; Solution = "GamersCommunity.Platform.sln" }
 )
 
 # Games are whatever is cloned next to this repository.
-$targets += Get-ChildItem $root -Directory -Filter "GamersCommunity.Games.*" | ForEach-Object {
-    $name = $_.Name -replace "^GamersCommunity\.Games\.", ""
+$targets += Get-ChildItem $root -Directory -Filter "Games.*" | ForEach-Object {
+    $name = $_.Name -replace "^Games\.", ""
     @{ Name = $name; Repo = $_.Name; Front = "$name.Front"; Solution = "GamersCommunity.$name.sln" }
 }
 

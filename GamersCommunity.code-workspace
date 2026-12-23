@@ -6,35 +6,35 @@
 		},
 		{
 			"name": "AgentKit",
-			"path": "../GamersCommunity.AgentKit"
+			"path": "../AgentKit"
 		},
 		{
 			"name": "DevKit",
-			"path": "../GamersCommunity.DevKit"
+			"path": "../DevKit"
 		},
 		{
 			"name": "Core",
-			"path": "../GamersCommunity.Core"
+			"path": "../Core"
 		},
 		{
 			"name": "Gateway",
-			"path": "../GamersCommunity.Gateway"
+			"path": "../Gateway"
 		},
 		{
 			"name": "Platform",
-			"path": "../GamersCommunity.Platform"
+			"path": "../Platform"
 		},
 		{
 			"name": "Game Template",
-			"path": "../GamersCommunity.Games.Template"
+			"path": "../Games.Template"
 		},
 		{
 			"name": "World Of Warcraft",
-			"path": "../GamersCommunity.Games.WorldOfWarcraft"
+			"path": "../Games.WorldOfWarcraft"
 		},
 		{
 			"name": "League Of Legends",
-			"path": "../GamersCommunity.Games.LeagueOfLegends"
+			"path": "../Games.LeagueOfLegends"
 		}
 	],
 	"settings": {

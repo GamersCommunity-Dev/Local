@@ -1,7 +1,7 @@
 # Spec — GamersCommunity.AgentKit (shared engineering / agent module)
 
 **Status:** Active (repo live; rollout in progress)  
-**Repo:** https://github.com/Bari77/GamersCommunity.AgentKit  
+**Repo:** https://github.com/GamersCommunity-Dev/AgentKit  
 **Goal:** One central place for engineering conditions, agent guidelines, and the Claude Code setup (rules + enforcement hooks) — consumed by every GamersCommunity repo as a **Git submodule** at `AgentKit/`, with optional **per-repo overrides**.
 
 ---
@@ -12,7 +12,7 @@ AI/engineering guidance was **duplicated and fragmented** across fat `AGENTS.md`
 
 ## 2. Decision
 
-**`Bari77/GamersCommunity.AgentKit`** is the shared module.
+**`GamersCommunity-Dev/AgentKit`** is the shared module.
 
 ```text
 <repo>/
@@ -49,7 +49,7 @@ See `AgentKit/POLICY.md`.
 
 ```powershell
 cd <product-repo>
-git submodule add https://github.com/Bari77/GamersCommunity.AgentKit.git AgentKit
+git submodule add https://github.com/GamersCommunity-Dev/AgentKit.git AgentKit
 git submodule update --init --recursive
 node AgentKit/scripts/sync-claude.mjs
 ```

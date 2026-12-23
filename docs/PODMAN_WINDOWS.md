@@ -5,7 +5,7 @@ Apps in this workspace expect infra on **`127.0.0.1`** (Rabbit `5672`, SQL `1433
 Run the setup script once after installing Podman (and again after recreating the machine if ports break):
 
 ```powershell
-cd GamersCommunity.Local
+cd Local
 # Elevated PowerShell (Administrator) — required for localhost portproxy
 ./scripts/Setup-PodmanWindows.ps1
 ```

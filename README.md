@@ -11,12 +11,12 @@ Server deployment (staging and prod) lives in [`deploy/`](deploy/README.md).
 
 ```text
 repos/
-  GamersCommunity.Local/     ← this repo
-  GamersCommunity.Core/
-  GamersCommunity.Gateway/
-  GamersCommunity.Platform/  ← backend + Platform.Front (shell)
-  GamersCommunity.DevKit/     ← optional (leads); game teams use @bari77/gc-create-game
-  GamersCommunity.Games.*/    ← optional per team
+  Local/     ← this repo
+  Core/
+  Gateway/
+  Platform/  ← backend + Platform.Front (shell)
+  DevKit/     ← optional (leads); game teams use @bari77/gc-create-game
+  Games.*/    ← optional per team
 ```
 
 ### Windows (Podman) — required once
@@ -24,7 +24,7 @@ repos/
 On Windows, published container ports often bind on the WSL VM IP only. Apps must keep using **`127.0.0.1`** — run the setup script **as Administrator** after installing Podman (and after recreating the machine):
 
 ```powershell
-cd GamersCommunity.Local
+cd Local
 ./scripts/Setup-PodmanWindows.ps1
 ```
 
@@ -33,7 +33,7 @@ Details, troubleshooting (`pids` cgroup, stale containers, mirrored networking):
 ## Start infra
 
 ```powershell
-cd GamersCommunity.Local
+cd Local
 Copy-Item .env.example .env   # once
 ./scripts/up.ps1              # or: podman compose up -d
 ```
@@ -51,7 +51,7 @@ Copy-Item .env.example .env   # once
 ## Accounts
 
 Accounts are local: Platform stores them (ASP.NET Identity) and the Gateway signs the sessions
-(`GamersCommunity.Gateway/docs/AUTHENTICATION.md`). Players sign up with an email and a password, or with Google.
+(`Gateway/docs/AUTHENTICATION.md`). Players sign up with an email and a password, or with Google.
 
 ### Administrator
 
@@ -92,7 +92,7 @@ Do **not** run a game-full compose (WoW/Template) at the same time as this stack
 |-----|-----|-----|
 | Gateway | `cd Gateway && dotnet run` | http://127.0.0.1:5000 |
 | Platform consumer | `cd Platform.Consumer && dotnet run` | (worker; applies EF migrations on start) |
-| Front (shell) | `cd GamersCommunity.Platform/Platform.Front && npm start` | http://localhost:4200 → API `http://127.0.0.1:5000/api` |
+| Front (shell) | `cd Platform/Platform.Front && npm start` | http://localhost:4200 → API `http://127.0.0.1:5000/api` |
 | WoW Front (remote) | `cd WorldOfWarcraft.Front && npm start` | http://127.0.0.1:4201 → API `http://127.0.0.1:5000/api` |
 | LoL Front (remote) | `cd LeagueOfLegends.Front && npm start` | http://127.0.0.1:4202 → API `http://127.0.0.1:5000/api` |
 | WoW consumer (optional) | `cd WorldOfWarcraft.Consumer && dotnet run` | uses Local Rabbit + SQL |
@@ -106,15 +106,15 @@ Development configs already use:
 
 ```powershell
 # Gateway
-cd GamersCommunity.Gateway/Gateway
+cd Gateway/Gateway
 dotnet run
 
 # Platform
-cd GamersCommunity.Platform/Platform.Consumer
+cd Platform/Platform.Consumer
 dotnet run
 
 # Front
-cd GamersCommunity.Platform/Platform.Front
+cd Platform/Platform.Front
 npm start
 ```
 
