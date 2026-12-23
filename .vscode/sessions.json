@@ -20,7 +20,7 @@
             },
             {
                 "name": "DevKit",
-                "cwd": "../GamersCommunity.DevKit",
+                "cwd": "../DevKit",
                 "icon": "beaker",
                 "color": "terminal.ansiYellow",
                 "isTransient": true,
@@ -31,7 +31,7 @@
             },
             {
                 "name": "Gateway",
-                "cwd": "../GamersCommunity.Gateway/Gateway",
+                "cwd": "../Gateway/Gateway",
                 "icon": "radio-tower",
                 "color": "terminal.ansiMagenta",
                 "isTransient": true,
@@ -43,7 +43,7 @@
             [
                 {
                     "name": "Platform.Consumer",
-                    "cwd": "../GamersCommunity.Platform/Platform.Consumer",
+                    "cwd": "../Platform/Platform.Consumer",
                     "icon": "server-process",
                     "color": "terminal.ansiBlue",
                     "isTransient": true,
@@ -54,7 +54,7 @@
                 },
                 {
                     "name": "Platform.Front",
-                    "cwd": "../GamersCommunity.Platform/Platform.Front",
+                    "cwd": "../Platform/Platform.Front",
                     "icon": "browser",
                     "color": "terminal.ansiRed",
                     "isTransient": true,
@@ -68,7 +68,7 @@
             [
                 {
                     "name": "WoW.Consumer",
-                    "cwd": "../GamersCommunity.Games.WorldOfWarcraft/WorldOfWarcraft.Consumer",
+                    "cwd": "../Games.WorldOfWarcraft/WorldOfWarcraft.Consumer",
                     "icon": "circuit-board",
                     "color": "terminal.ansiBlue",
                     "isTransient": true,
@@ -79,7 +79,7 @@
                 },
                 {
                     "name": "WoW.Front",
-                    "cwd": "../GamersCommunity.Games.WorldOfWarcraft/WorldOfWarcraft.Front",
+                    "cwd": "../Games.WorldOfWarcraft/WorldOfWarcraft.Front",
                     "icon": "game",
                     "color": "terminal.ansiRed",
                     "isTransient": true,
@@ -90,7 +90,7 @@
                 },
                 {
                     "name": "WoW.Workspace",
-                    "cwd": "../GamersCommunity.Games.WorldOfWarcraft/WorldOfWarcraft.Front",
+                    "cwd": "../Games.WorldOfWarcraft/WorldOfWarcraft.Front",
                     "icon": "browser",
                     "color": "terminal.ansiYellow",
                     "isTransient": true,
@@ -103,7 +103,7 @@
             [
                 {
                     "name": "LoL.Consumer",
-                    "cwd": "../GamersCommunity.Games.LeagueOfLegends/LeagueOfLegends.Consumer",
+                    "cwd": "../Games.LeagueOfLegends/LeagueOfLegends.Consumer",
                     "icon": "circuit-board",
                     "color": "terminal.ansiBlue",
                     "isTransient": true,
@@ -114,7 +114,7 @@
                 },
                 {
                     "name": "LoL.Front",
-                    "cwd": "../GamersCommunity.Games.LeagueOfLegends/LeagueOfLegends.Front",
+                    "cwd": "../Games.LeagueOfLegends/LeagueOfLegends.Front",
                     "icon": "game",
                     "color": "terminal.ansiRed",
                     "isTransient": true,
@@ -125,7 +125,7 @@
                 },
                 {
                     "name": "LoL.Workspace",
-                    "cwd": "../GamersCommunity.Games.LeagueOfLegends/LeagueOfLegends.Front",
+                    "cwd": "../Games.LeagueOfLegends/LeagueOfLegends.Front",
                     "icon": "browser",
                     "color": "terminal.ansiYellow",
                     "isTransient": true,
